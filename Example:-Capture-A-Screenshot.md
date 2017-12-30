@@ -18,7 +18,7 @@ The screenshot will be written to a file named `example.jpg` in that location.
 
 For the screenshot to work as expected, we have to wait for the page to load. Requesting a screenshot will save an image of whatever has been rendered at the time it is requested, usually a blank pr partially rendered screen if the page hasn't had time to load.
 
-This script uses an event lister to render the screenshot when the [`Page.loadEventFired`](https://chromedevtools.github.io/devtools-protocol/tot/Page/#event-loadEventFired) event is fired.
+This script uses an event lister to wait until the [`Page.loadEventFired`](https://chromedevtools.github.io/devtools-protocol/tot/Page/#event-loadEventFired) event fires before rendering the screenshot.
 
 ```go
 package main
