@@ -1,22 +1,34 @@
 ```go
 import (
-	"github.com/mkenney/go-chrome/protocol/emulation"
-	"github.com/mkenney/go-chrome/protocol/page"
-	"github.com/mkenney/go-chrome/socket"
+	chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
-    browser := chrome.New(&chrome.Args{
-        "addr":               []interface{}{"localhost"},
-        "disable-extensions": nil,
-        "disable-gpu":        nil,
-        "headless":           nil,
-        "hide-scrollbars":    nil,
-        "no-first-run":       nil,
-        "no-sandbox":         nil,
-        "port":               []interface{}{9222},
-        "remote-debugging-address": []interface{}{"0.0.0.0"},
-        "remote-debugging-port":    []interface{}{9222},
-    }, "", "", ""),
+    var err error
+
+    // ... snip ... //
+
+	// Set the viewport parameters
+	err = tab.Socket().Emulation().SetDeviceMetricsOverride(&emulation.SetDeviceMetricsOverrideParams{
+		Width:  1440,
+		Height: 1440,
+		ScreenOrientation: &emulation.ScreenOrientation{
+			Type:  "portraitPrimary",
+			Angle: 90,
+		},
+	})
+	if nil != err {
+		panic(err.Error())
+	}
+
+    // Capture the current screenshot
+    result, err := tab.Socket().Page().CaptureScreenshot(&page.CaptureScreenshotParams{
+        Format: "jpeg",
+        Quality: 50,
+    })
+	if nil != err {
+		panic(err.Error())
+	}
+
 }
 ```

@@ -19,6 +19,8 @@ func main() {
     }, "", "", "")
 
     // Start the chrome process.
-    browser.Launch()
+    if err := browser.Launch(); nil != err {
+        panic(err.Error())
+	}
 }
 ```
