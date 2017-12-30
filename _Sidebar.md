@@ -1,2 +1,2 @@
-* Examples
-[Page.CaptureScreenshot](wiki/Example:-Page.CaptureScreenshot)
+# Examples
+* [Page.CaptureScreenshot](wiki/Example:-Page.CaptureScreenshot)
