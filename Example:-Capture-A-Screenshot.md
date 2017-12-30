@@ -1,5 +1,3 @@
-Enable page events for a tab
-
 To test the script below in a docker environment, save it to a file named `main.go` in an otherwise empty directory and run this command:
 ```sh
 $ docker run -it --rm -v $(pwd):/go/src/test -v $(pwd):/tmp/test mkenney/chromium-headless:latest sh -cexu "cd /go/src/test && (dep init || dep ensure) && go build -o /go/bin/app && /go/bin/app"
