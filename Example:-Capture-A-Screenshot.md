@@ -42,10 +42,8 @@ func main() {
         panic(err.Error())
     }
 
-    // Create a function to execute when the page load event fires
-    results := make(chan *page.CaptureScreenshotResult)
-
     // Create an event handler
+    results := make(chan *page.CaptureScreenshotResult)
     loadEventHandler := sock.NewEventHandler("Page.loadEventFired", func(response *sock.Response) {
         // Code here will execute when the event fires
 
@@ -82,12 +80,17 @@ func main() {
     for {
         switch {
         case result := <- results:
-            // Write the image to a file
+            // Decode the base64 encoded image
             data, err := base64.StdEncoding.DecodeString(result.Data)
             if nil != err {
                 panic(err.Error())
             }
+
+            // Write the generated image to a file
             err := ioutil.WriteFile("/tmp/www.google.com.jpg", data, 0644)
+            if nil != err {
+                panic(err.Error())
+            }
             return
         default:
             time.Sleep(time.Millisecond * 100)
