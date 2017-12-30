@@ -1,1 +1,1 @@
-Welcome to the go-chrome wiki!
+[Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) API
