@@ -1,0 +1,97 @@
+Enable page events for a tab
+
+```go
+import (
+	chrome "github.com/mkenney/go-chrome"
+)
+
+func main() {
+    var err error
+
+    // Define a chrome instance with remote debugging enabled.
+    browser := chrome.New(&chrome.Args{
+        "addr":               []interface{}{"localhost"},
+        "disable-extensions": nil,
+        "disable-gpu":        nil,
+        "headless":           nil,
+        "hide-scrollbars":    nil,
+        "no-first-run":       nil,
+        "no-sandbox":         nil,
+        "port":               []interface{}{9222},
+        "remote-debugging-address": []interface{}{"0.0.0.0"},
+        "remote-debugging-port":    []interface{}{9222},
+    }, "", "", "")
+
+    // Start the chrome process.
+    if err := browser.Launch(); nil != err {
+        panic(err.Error())
+	}
+
+    // Enable Page events for this tab
+	if err := tab.Socket().Page().Enable(); nil != err {
+        panic(err.Error())
+    }
+
+    // Open a tab and navigate to the URL you want to screenshot
+	if tab, err := browser.NewTab("https://www.google.com"); nil != err {
+        panic(err.Error())
+	}
+
+    // Enable Page events for this tab
+	if err := tab.Socket().Page().Enable(); nil != err {
+        panic(err.Error())
+    }
+
+    // Create a function to execute when the page load event fires
+    results := make(chan *page.CaptureScreenshotResult)
+
+    // Create an event handler
+	loadEventHandler := sock.NewEventHandler("Page.loadEventFired", func(response *sock.Response) {
+        // Code here will execute when the event fires
+
+        // Set the device emulation parameters
+        err = tab.Socket().Emulation().SetDeviceMetricsOverride(&emulation.SetDeviceMetricsOverrideParams{
+            Width:  1440,
+            Height: 1440,
+            ScreenOrientation: &emulation.ScreenOrientation{
+                Type:  "portraitPrimary",
+                Angle: 90,
+            },
+        })
+        if nil != err {
+            panic(err.Error())
+        }
+
+        // Capture the current screenshot
+        result, err := tab.Socket().Page().CaptureScreenshot(&page.CaptureScreenshotParams{
+            Format: "jpeg",
+            Quality: 50,
+        })
+        if nil != err {
+            panic(err.Error())
+        }
+
+        results <- result
+	})
+
+    // Add the handler to the stack for this tab. Multiple handlers can listen
+    // to the same event.
+    tab.Socket().AddEventHandler(loadEventHandler)
+
+    // Wait for the handler to fire
+    for {
+        switch {
+        case result := <- results:
+            // Write the image to a file
+            data, err := base64.StdEncoding.DecodeString(result.Data)
+            if nil != err {
+                panic(err.Error())
+            }
+            err := ioutil.WriteFile("/tmp/www.google.com.jpg", data, 0644)
+            return
+        default:
+            time.Sleep(time.Millisecond * 100)
+        }
+    }
+}
+```
