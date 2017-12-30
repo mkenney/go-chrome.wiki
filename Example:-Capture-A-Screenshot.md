@@ -6,7 +6,10 @@ $ docker run -it --rm \
     -v $(pwd):/tmp/test \
     -e LOG_LEVEL=debug \
     mkenney/chromium-headless:latest \
-        sh -cexu "cd /go/src/test && (dep init || dep ensure -update) && go build -o /go/bin/app && /go/bin/app"
+        sh -cexu "cd /go/src/test \
+            && (dep init || dep ensure) \
+            && go build -o /go/bin/app \
+            && /go/bin/app"
 ```
 
 The screenshot will be written to a file named `example.jpg` in that location.
