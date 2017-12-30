@@ -1,7 +1,7 @@
 # Testing the script
 To test the script below in a docker environment, save it to a file named `main.go` in an otherwise empty directory and run this command from the same location:
 ```sh
-$ docker run -it --rm \
+docker run -it --rm \
     -v $(pwd):/go/src/test \
     -v $(pwd):/tmp/test \
     -e LOG_LEVEL=debug \
