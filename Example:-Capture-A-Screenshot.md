@@ -27,13 +27,13 @@ func main() {
         panic(err.Error())
     }
 
-    // Enable Page events for this tab
-    if err := tab.Socket().Page().Enable(); nil != err {
+    // Open a tab and navigate to the URL you want to screenshot
+    if tab, err := browser.NewTab("https://www.google.com"); nil != err {
         panic(err.Error())
     }
 
-    // Open a tab and navigate to the URL you want to screenshot
-    if tab, err := browser.NewTab("https://www.google.com"); nil != err {
+    // Enable Page events for this tab
+    if err := tab.Socket().Page().Enable(); nil != err {
         panic(err.Error())
     }
 
