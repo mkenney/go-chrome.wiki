@@ -4,6 +4,7 @@ chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
+
     // Define a chrome instance with remote debugging enabled.
     browser := chrome.New(&chrome.Args{
         "addr":               []interface{}{"localhost"},

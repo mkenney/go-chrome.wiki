@@ -80,6 +80,7 @@ func main() {
     for {
         switch {
         case result := <- results:
+
             // Decode the base64 encoded image
             data, err := base64.StdEncoding.DecodeString(result.Data)
             if nil != err {
