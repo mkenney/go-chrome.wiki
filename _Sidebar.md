@@ -1,2 +1,2 @@
 * Examples
-[Page.CaptureScreenshot](Example:-Page.CaptureScreenshot.md)
+[Page.CaptureScreenshot](wiki/Example:-Page.CaptureScreenshot)
