@@ -10,11 +10,12 @@ func main() {
     // ... snip ... //
 
     // Create an event handler
-    loadEventHandler := socket.NewEventHandler("Page.loadEventFired", func(response *socket.Response) {
-
-        // ... Code here will execute when the event fires ... //
-
-    })
+    loadEventHandler := socket.NewEventHandler(
+        "Page.loadEventFired",
+        func(response *socket.Response) {
+            // ... Code here will execute when the event fires ... //
+        },
+    )
 
     // Add the handler to the stack for this tab. Multiple handlers can listen
     // to the same event.
