@@ -1,0 +1,1 @@
+A [base image](https://hub.docker.com/r/mkenney/chromium-headless/) with chrome pre-installed is available.
