@@ -8,4 +8,4 @@
 * [[Complete screenshot program|Example:-Capture-A-Screenshot]]
 
 # Dev tools
-* [[Chromium Docker image|https://hub.docker.com/r/mkenney/chromium-headless/]]
+* <a href="https://hub.docker.com/r/mkenney/chromium-headless/" target="_blank">Chromium Docker image</a>
