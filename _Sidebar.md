@@ -5,4 +5,4 @@
 * [[Define an event handler|Example:-chrome.socket.AddEventHandler]]
 * [[Enable Page events|Example:-chrome.Browser.Socket.Page.Enable]]
 * [[Capture a screenshot|Example:-chrome.socket.Page.CaptureScreenshot]]
-* [[Complete Program|Example:-Capture-A-Screenshot]]
+* [[Complete screenshot program|Example:-Capture-A-Screenshot]]
