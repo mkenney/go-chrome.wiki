@@ -8,4 +8,4 @@
 * [[Complete screenshot program|Example:-Capture-A-Screenshot]]
 
 # Dev tools
-* [[Chromeium Docker image|Tools:-Docker-image]]
+* [[Chromium Docker image|Tools:-Docker-image]]
