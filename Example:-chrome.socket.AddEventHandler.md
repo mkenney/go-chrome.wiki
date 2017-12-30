@@ -1,4 +1,6 @@
 ```go
+package main
+
 import (
     chrome "github.com/mkenney/go-chrome"
     "github.com/mkenney/go-chrome/socket"
