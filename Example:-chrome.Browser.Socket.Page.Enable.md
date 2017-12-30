@@ -10,7 +10,7 @@ func main() {
 
     // ... snip ... //
 
-	// Enable Page events for this tab
+    // Enable Page events for this tab
 	if err := tab.Socket().Page().Enable(); nil != err {
         panic(err.Error())
     }
