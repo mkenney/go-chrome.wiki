@@ -1,2 +1,2 @@
-# Examples
-* [Page.CaptureScreenshot](wiki/Example:-Page.CaptureScreenshot)
+# Protocol Examples
+* [`Page.CaptureScreenshot`](wiki/Example:-Page.CaptureScreenshot)
