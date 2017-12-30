@@ -1,3 +1,3 @@
 # Protocol Examples
-* [`chrome.New()`](wiki/Example:-chrome.New)
-* [`chrome.socket.Page().CaptureScreenshot()`](wiki/Example:-Page.CaptureScreenshot)
+* [Launch Headless Chrome](wiki/Example:-chrome.New)
+* [Capture a Screenshot](wiki/Example:-chrome.socket.page.CaptureScreenshot)
