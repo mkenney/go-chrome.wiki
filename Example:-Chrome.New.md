@@ -1,12 +1,10 @@
 ```go
 import (
-	"github.com/mkenney/go-chrome/protocol/emulation"
-	"github.com/mkenney/go-chrome/protocol/page"
-	"github.com/mkenney/go-chrome/socket"
+	chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
-    // Start a headless chrome instance with remote debugging enabled
+    // Define a chrome instance with remote debugging enabled.
     browser := chrome.New(&chrome.Args{
         "addr":               []interface{}{"localhost"},
         "disable-extensions": nil,
@@ -18,6 +16,9 @@ func main() {
         "port":               []interface{}{9222},
         "remote-debugging-address": []interface{}{"0.0.0.0"},
         "remote-debugging-port":    []interface{}{9222},
-    }, "", "", ""),
+    }, "", "", "")
+
+    // Start the chrome process.
+    browser.Launch()
 }
 ```
