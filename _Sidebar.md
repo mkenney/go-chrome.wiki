@@ -3,6 +3,6 @@
 * [[Launch Headless Chrome|Example:-chrome.New]]
 * [[Open a new tab|Example:-chrome.Browser.NewTab]]
 * [[Define an event handler|Example:-chrome.socket.AddEventHandler]]
-* [[Enable Tab events|Example:-chrome.Browser.Socket.Page.Enable]]
+* [[Enable Page events|Example:-chrome.Browser.Socket.Page.Enable]]
 * [[Capture a screenshot|Example:-chrome.socket.Page.CaptureScreenshot]]
 * [[Complete Program|Example:-Capture-A-Screenshot]]
