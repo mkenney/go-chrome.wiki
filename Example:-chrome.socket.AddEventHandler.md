@@ -9,16 +9,11 @@ func main() {
 
     // ... snip ... //
 
-    // Create a function to execute when the page load event fires
-    captureScreenshot = func() {
-        // ... snip ... //
-    }
-
     // Create an event handler
-    results := make(chan interface{})
     loadEventHandler := socket.NewEventHandler("Page.loadEventFired", func(response *socket.Response) {
-        // Code here will execute when the event fires
-        results <- renderScreenshot()
+
+        // ... Code here will execute when the event fires ... //
+
     })
 
     // Add the handler to the stack for this tab. Multiple handlers can listen
