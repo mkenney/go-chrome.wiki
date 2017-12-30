@@ -2,7 +2,7 @@ Enable page events for a tab
 
 ```go
 import (
-	chrome "github.com/mkenney/go-chrome"
+    chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
@@ -25,20 +25,20 @@ func main() {
     // Start the chrome process.
     if err := browser.Launch(); nil != err {
         panic(err.Error())
-	}
+    }
 
     // Enable Page events for this tab
-	if err := tab.Socket().Page().Enable(); nil != err {
+    if err := tab.Socket().Page().Enable(); nil != err {
         panic(err.Error())
     }
 
     // Open a tab and navigate to the URL you want to screenshot
-	if tab, err := browser.NewTab("https://www.google.com"); nil != err {
+    if tab, err := browser.NewTab("https://www.google.com"); nil != err {
         panic(err.Error())
-	}
+    }
 
     // Enable Page events for this tab
-	if err := tab.Socket().Page().Enable(); nil != err {
+    if err := tab.Socket().Page().Enable(); nil != err {
         panic(err.Error())
     }
 
@@ -46,7 +46,7 @@ func main() {
     results := make(chan *page.CaptureScreenshotResult)
 
     // Create an event handler
-	loadEventHandler := sock.NewEventHandler("Page.loadEventFired", func(response *sock.Response) {
+    loadEventHandler := sock.NewEventHandler("Page.loadEventFired", func(response *sock.Response) {
         // Code here will execute when the event fires
 
         // Set the device emulation parameters
@@ -72,7 +72,7 @@ func main() {
         }
 
         results <- result
-	})
+    })
 
     // Add the handler to the stack for this tab. Multiple handlers can listen
     // to the same event.

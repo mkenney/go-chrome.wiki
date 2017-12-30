@@ -1,6 +1,6 @@
 ```go
 import (
-	chrome "github.com/mkenney/go-chrome"
+chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
@@ -21,6 +21,6 @@ func main() {
     // Start the chrome process.
     if err := browser.Launch(); nil != err {
         panic(err.Error())
-	}
+}
 }
 ```

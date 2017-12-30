@@ -2,7 +2,7 @@ Enable page events for a tab
 
 ```go
 import (
-	chrome "github.com/mkenney/go-chrome"
+    chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
@@ -11,7 +11,7 @@ func main() {
     // ... snip ... //
 
     // Enable Page events for this tab
-	if err := tab.Socket().Page().Enable(); nil != err {
+    if err := tab.Socket().Page().Enable(); nil != err {
         panic(err.Error())
     }
 }
