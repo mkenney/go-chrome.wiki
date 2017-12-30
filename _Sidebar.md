@@ -1,3 +1,3 @@
 # Protocol Examples
-* [`Page.CaptureScreenshot`](wiki/Example:-chrome.New)
-* [`Page.CaptureScreenshot`](wiki/Example:-Page.CaptureScreenshot)
+* [`chrome.New()`](wiki/Example:-chrome.New)
+* [`chrome.socket.Page().CaptureScreenshot()`](wiki/Example:-Page.CaptureScreenshot)
