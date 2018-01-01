@@ -2,14 +2,14 @@
 package main
 
 import (
-    chrome "github.com/mkenney/go-chrome"
+	chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
 
-    // ... snip ... //
+	// ... snip ... //
 
-    // Open a tab and navigate to a URL
+	// Open a tab and navigate to a URL
 	tab, err := browser.NewTab("https://www.google.com")
 	if nil != err {
 		panic(err.Error())

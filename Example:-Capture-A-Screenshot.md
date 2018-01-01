@@ -2,14 +2,14 @@
 To test the script below in a docker environment, save it to a file named `main.go` in an otherwise empty directory and run this command from the same location:
 ```sh
 docker run -it --rm \
-    -v $(pwd):/go/src/test \
-    -v $(pwd):/tmp/test \
-    -e LOG_LEVEL=debug \
-    mkenney/chromium-headless:latest \
-        sh -cexu "cd /go/src/test \
-            && (dep init || dep ensure) \
-            && go build -o /go/bin/app \
-            && /go/bin/app"
+	-v $(pwd):/go/src/test \
+	-v $(pwd):/tmp/test \
+	-e LOG_LEVEL=debug \
+	mkenney/chromium-headless:latest \
+		sh -cexu "cd /go/src/test \
+			&& (dep init || dep ensure) \
+			&& go build -o /go/bin/app \
+			&& /go/bin/app"
 ```
 
 The screenshot will be written to a file named `example.jpg` in that location.

@@ -13,8 +13,8 @@ func main() {
     // ... snip ... //
 
     // Enable Page events for this tab
-	if err := tab.Page().Enable(); nil != err {
-		panic(err.Error())
-	}
+    if err := tab.Page().Enable(); nil != err {
+        panic(err.Error())
+    }
 }
 ```

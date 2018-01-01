@@ -2,12 +2,12 @@
 package main
 
 import (
-    chrome "github.com/mkenney/go-chrome"
+	chrome "github.com/mkenney/go-chrome"
 )
 
 func main() {
 
-    // Define a chrome instance with remote debugging enabled.
+	// Define a chrome instance with remote debugging enabled.
 	browser := chrome.New(
 		&chrome.Flags{
 			"addr":               []interface{}{"localhost"},
@@ -27,7 +27,7 @@ func main() {
 		"",
 	)
 
-    // Start the chrome process.
+	// Start the chrome process.
 	if err := browser.Launch(); nil != err {
 		panic(err.Error())
 	}
