@@ -2,40 +2,40 @@
 package main
 
 import (
-    chrome "github.com/mkenney/go-chrome"
-    "github.com/mkenney/go-chrome/protocol/emulation"
-    "github.com/mkenney/go-chrome/protocol/page"
+	chrome "github.com/mkenney/go-chrome"
+	"github.com/mkenney/go-chrome/protocol/emulation"
+	"github.com/mkenney/go-chrome/protocol/page"
 )
 
 func main() {
-    var err error
+	var err error
 
-    // ... snip ... //
+	// ... snip ... //
 
-    // Set the device emulation parameters
-    err = tab.Emulation().SetDeviceMetricsOverride(
-        &emulation.SetDeviceMetricsOverrideParams{
-            Width:  1440,
-            Height: 1440,
-            ScreenOrientation: &emulation.ScreenOrientation{
-                Type:  "portraitPrimary",
-                Angle: 90,
-            },
-        },
-    )
-    if nil != err {
-        panic(err.Error())
-    }
+	// Set the device emulation parameters
+	err = tab.Emulation().SetDeviceMetricsOverride(
+		&emulation.SetDeviceMetricsOverrideParams{
+			Width:  1440,
+			Height: 1440,
+			ScreenOrientation: &emulation.ScreenOrientation{
+				Type:  "portraitPrimary",
+				Angle: 90,
+			},
+		},
+	)
+	if nil != err {
+		panic(err.Error())
+	}
 
-    // Capture the current screenshot
-    result, err := tab.Page().CaptureScreenshot(
-        &page.CaptureScreenshotParams{
-            Format:  "jpeg",
-            Quality: 50,
-        },
-    )
-    if nil != err {
-        panic(err.Error())
-    }
+	// Capture the current screenshot
+	result, err := tab.Page().CaptureScreenshot(
+		&page.CaptureScreenshotParams{
+			Format:  "jpeg",
+			Quality: 50,
+		},
+	)
+	if nil != err {
+		panic(err.Error())
+	}
 }
 ```
