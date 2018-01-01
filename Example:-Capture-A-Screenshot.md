@@ -40,7 +40,7 @@ func main() {
 
 	// Define a chrome instance with remote debugging enabled.
 	browser := chrome.New(
-		&chrome.Args{
+		&chrome.Flags{
 			"addr":               []interface{}{"localhost"},
 			"disable-extensions": nil,
 			"disable-gpu":        nil,
@@ -53,6 +53,7 @@ func main() {
 			"remote-debugging-port":    []interface{}{9222},
 		},
 		"/usr/bin/google-chrome",
+		"",
 		"",
 		"",
 	)
@@ -69,7 +70,7 @@ func main() {
 	}
 
 	// Enable Page events for this tab
-	if err := tab.Socket().Page().Enable(); nil != err {
+	if err := tab.Page().Enable(); nil != err {
 		panic(err.Error())
 	}
 
@@ -85,7 +86,7 @@ func main() {
 		func(response *socket.Response) {
 
 			// Set the device emulation parameters
-			err = tab.Socket().Emulation().SetDeviceMetricsOverride(
+			err = tab.Emulation().SetDeviceMetricsOverride(
 				&emulation.SetDeviceMetricsOverrideParams{
 					Width:  1440,
 					Height: 1440,
@@ -100,7 +101,7 @@ func main() {
 			}
 
 			// Capture the current screenshot
-			result, err := tab.Socket().Page().CaptureScreenshot(
+			result, err := tab.Page().CaptureScreenshot(
 				&page.CaptureScreenshotParams{
 					Format:  "jpeg",
 					Quality: 50,
@@ -116,7 +117,7 @@ func main() {
 
 	// Add the handler to the stack for this tab. Multiple handlers can listen
 	// to the same event.
-	tab.Socket().AddEventHandler(loadEventHandler)
+	tab.AddEventHandler(loadEventHandler)
 
 	// Wait for the handler to fire
 	for {
