@@ -30,8 +30,8 @@ import (
 	"time"
 
 	chrome "github.com/mkenney/go-chrome"
-	"github.com/mkenney/go-chrome/protocol/emulation"
-	"github.com/mkenney/go-chrome/protocol/page"
+	"github.com/mkenney/go-chrome/cdtp/emulation"
+	"github.com/mkenney/go-chrome/cdtp/page"
 	"github.com/mkenney/go-chrome/socket"
 )
 
