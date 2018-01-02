@@ -120,28 +120,20 @@ func main() {
 	tab.AddEventHandler(loadEventHandler)
 
 	// Wait for the handler to fire
-	for {
-		select {
-		case result := <-results:
+	result := <-results
 
-			// Decode the base64 encoded image
-			data, err := base64.StdEncoding.DecodeString(result.Data)
-			if nil != err {
-				panic(err.Error())
-			}
-
-			// Write the generated image to a file
-			err = ioutil.WriteFile("/tmp/test/example.jpg", data, 0644)
-			if nil != err {
-				panic(err.Error())
-			}
-
-			fmt.Println("Finished rendering example.jpg")
-			return
-
-		default:
-			time.Sleep(time.Millisecond * 100)
-		}
+	// Decode the base64 encoded image
+	data, err := base64.StdEncoding.DecodeString(result.Data)
+	if nil != err {
+		panic(err.Error())
 	}
+
+	// Write the generated image to a file
+	err = ioutil.WriteFile("/tmp/test/example.jpg", data, 0644)
+	if nil != err {
+		panic(err.Error())
+	}
+
+	fmt.Println("Finished rendering example.jpg")
 }
 ```
