@@ -1,4 +1,4 @@
-# Protocol Examples
+# API Examples
 #### Capturing a screenshot
 * [[Launch Headless Chrome|Example:-chrome.New]]
 * [[Open a new tab|Example:-chrome.Browser.NewTab]]
