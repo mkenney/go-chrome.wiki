@@ -13,7 +13,7 @@ func main() {
 	// ... snip ... //
 
 	// Set the device emulation parameters
-	err = tab.Emulation().SetDeviceMetricsOverride(
+	metricsOverride := <-tab.Emulation().SetDeviceMetricsOverride(
 		&emulation.SetDeviceMetricsOverrideParams{
 			Width:  1440,
 			Height: 1440,
@@ -23,19 +23,19 @@ func main() {
 			},
 		},
 	)
-	if nil != err {
-		panic(err.Error())
+	if nil != metricsOverride.CDTPError {
+		panic(metricsOverride.CDTPError.Error())
 	}
 
 	// Capture the current screenshot
-	result, err := tab.Page().CaptureScreenshot(
+	screenshot := <-tab.Page().CaptureScreenshot(
 		&page.CaptureScreenshotParams{
 			Format:  "jpeg",
 			Quality: 50,
 		},
 	)
-	if nil != err {
-		panic(err.Error())
+	if nil != screenshot.CDTPError {
+		panic(screenshot.CDTPError.Error())
 	}
 }
 ```
