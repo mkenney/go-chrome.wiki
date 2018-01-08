@@ -1,4 +1,4 @@
-Enable page events for a tab. This is important as until they are explicityly enabled none of the [`Page` events](https://chromedevtools.github.io/devtools-protocol/tot/Page/#events) will be delivered to the devtools websocket. This is also true of various other functionality in Chrome. See the [documentation](https://chromedevtools.github.io/devtools-protocol/tot/) for details.
+Enable page events for a tab. This is important as until they are explicitly enabled none of the [`Page` events](https://chromedevtools.github.io/devtools-protocol/tot/Page/#events) will be delivered to the devtools websocket. This is also true of various other functionality in Chrome. See the [documentation](https://chromedevtools.github.io/devtools-protocol/tot/) for details.
 
 ```go
 package main
