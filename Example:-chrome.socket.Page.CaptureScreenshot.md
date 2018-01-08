@@ -23,8 +23,8 @@ func main() {
 			},
 		},
 	)
-	if nil != metricsOverride.CDTPError {
-		panic(metricsOverride.CDTPError.Error())
+	if nil != metricsOverride.Err {
+		panic(metricsOverride.Err.Error())
 	}
 
 	// Capture the current screenshot
@@ -34,8 +34,8 @@ func main() {
 			Quality: 50,
 		},
 	)
-	if nil != screenshot.CDTPError {
-		panic(screenshot.CDTPError.Error())
+	if nil != screenshot.Err {
+		panic(screenshot.Err.Error())
 	}
 }
 ```

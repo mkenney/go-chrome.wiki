@@ -1,3 +1,5 @@
+Event handlers are code that executes when a particular event is returned by the websocket listening to a Page (Tab). Event handlers are executed as goroutines and do not return data. To capture data from a handler the best strategy is to create a channel and use that to capture any output.
+
 ```go
 package main
 
