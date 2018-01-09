@@ -12,7 +12,7 @@
     </td>
 </tr><tr>
     <td>
-        <a href="https://github.com/mkenney/stability-badges#stable"><img src="https://img.shields.io/badge/stability-stable-yellow.svg" alt="Stable"></a>
+        <a href="https://github.com/mkenney/stability-badges#stable"><img src="https://img.shields.io/badge/stability-stable-9370DB.svg" alt="Stable"></a>
     </td>
 </tr><tr>
     <td width="150">
