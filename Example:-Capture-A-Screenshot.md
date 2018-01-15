@@ -29,10 +29,10 @@ import (
 	"io/ioutil"
 	"time"
 
-	chrome "github.com/mkenney/go-chrome"
-	"github.com/mkenney/go-chrome/cdtp/emulation"
-	"github.com/mkenney/go-chrome/cdtp/page"
-	"github.com/mkenney/go-chrome/socket"
+	chrome "github.com/mkenney/go-chrome/tot"
+	"github.com/mkenney/go-chrome/tot/cdtp/emulation"
+	"github.com/mkenney/go-chrome/tot/cdtp/page"
+	"github.com/mkenney/go-chrome/tot/socket"
 )
 
 func main() {

@@ -2,7 +2,7 @@
 package main
 
 import (
-	chrome "github.com/mkenney/go-chrome"
+	chrome "github.com/mkenney/go-chrome/tot"
 )
 
 func main() {

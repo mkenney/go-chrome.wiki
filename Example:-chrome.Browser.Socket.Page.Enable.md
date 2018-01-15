@@ -4,7 +4,7 @@ Enable page events for a tab. This is important as until they are explicitly ena
 package main
 
 import (
-	chrome "github.com/mkenney/go-chrome"
+	chrome "github.com/mkenney/go-chrome/tot"
 )
 
 func main() {

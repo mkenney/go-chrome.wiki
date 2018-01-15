@@ -2,9 +2,9 @@
 package main
 
 import (
-	chrome "github.com/mkenney/go-chrome"
-	"github.com/mkenney/go-chrome/cdtp/emulation"
-	"github.com/mkenney/go-chrome/cdtp/page"
+	chrome "github.com/mkenney/go-chrome/tot"
+	"github.com/mkenney/go-chrome/tot/cdtp/emulation"
+	"github.com/mkenney/go-chrome/tot/cdtp/page"
 )
 
 func main() {

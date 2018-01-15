@@ -4,8 +4,8 @@ Event handlers are code that executes when a particular event is returned by the
 package main
 
 import (
-	chrome "github.com/mkenney/go-chrome"
-	"github.com/mkenney/go-chrome/socket"
+	chrome "github.com/mkenney/go-chrome/tot"
+	"github.com/mkenney/go-chrome/tot/socket"
 )
 
 func main() {
