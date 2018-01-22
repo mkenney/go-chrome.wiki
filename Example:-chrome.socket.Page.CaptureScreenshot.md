@@ -18,7 +18,7 @@ func main() {
 			Width:  1440,
 			Height: 1440,
 			ScreenOrientation: &emulation.ScreenOrientation{
-				Type:  "portraitPrimary",
+				Type:  emulation.OrientationType.PortraitPrimary,
 				Angle: 90,
 			},
 		},
@@ -30,7 +30,7 @@ func main() {
 	// Capture the current screenshot
 	screenshot := <-tab.Page().CaptureScreenshot(
 		&page.CaptureScreenshotParams{
-			Format:  "jpeg",
+			Format:  page.Format.Jpeg,
 			Quality: 50,
 		},
 	)

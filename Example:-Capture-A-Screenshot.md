@@ -103,7 +103,7 @@ func main() {
 			// Capture the current screenshot
 			screenshotResult := <-tab.Page().CaptureScreenshot(
 				&page.CaptureScreenshotParams{
-					Format:  "jpeg",
+					Format:  page.Format.Jpeg,
 					Quality: 50,
 				},
 			)
