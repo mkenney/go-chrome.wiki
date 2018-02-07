@@ -4,17 +4,17 @@ Enable page events for a tab. This is important as until they are explicitly ena
 package main
 
 import (
-    chrome "github.com/mkenney/go-chrome/tot"
+	chrome "github.com/mkenney/go-chrome/tot"
 )
 
 func main() {
-    var err error
+	var err error
 
-    // ... snip ... //
+	// ... snip ... //
 
-    // Enable Page events for this tab
-    if enableResult := <-tab.Page().Enable(); nil != enableResult.Err {
-        panic(enableResult.Err.Error())
-    }
+	// Enable Page events for this tab
+	if enableResult := <-tab.Page().Enable(); nil != enableResult.Err {
+		panic(enableResult.Err.Error())
+	}
 }
 ```
