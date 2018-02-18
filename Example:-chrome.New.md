@@ -12,16 +12,16 @@ func main() {
 		// See https://developers.google.com/web/updates/2017/04/headless-chrome#cli
 		// for details about startup flags
 		&chrome.Flags{
-			"addr":			      []interface{}{"localhost"},
-			"disable-extensions": nil,
-			"disable-gpu":		  nil,
-			"headless":		      nil,
-			"hide-scrollbars":	  nil,
-			"no-first-run":	      nil,
-			"no-sandbox":		  nil,
-			"port":			      []interface{}{9222},
+			"addr":                     []interface{}{"localhost"},
+			"disable-extensions":       nil,
+			"disable-gpu":              nil,
+			"headless":                 nil,
+			"hide-scrollbars":          nil,
+			"no-first-run":             nil,
+			"no-sandbox":               nil,
+			"port":                     []interface{}{9222},
 			"remote-debugging-address": []interface{}{"0.0.0.0"},
-			"remote-debugging-port":	[]interface{}{9222},
+			"remote-debugging-port":    []interface{}{9222},
 		},
 		"/usr/bin/google-chrome", // Path to the chrome binary
 		"", // Working directory
