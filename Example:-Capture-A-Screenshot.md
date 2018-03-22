@@ -31,7 +31,6 @@ import (
 	chrome "github.com/mkenney/go-chrome/tot"
 	"github.com/mkenney/go-chrome/tot/cdtp/emulation"
 	"github.com/mkenney/go-chrome/tot/cdtp/page"
-	"github.com/mkenney/go-chrome/tot/socket"
 )
 
 func main() {
@@ -79,14 +78,22 @@ func main() {
 	// event handler.
 	results := make(chan *page.CaptureScreenshotResult)
 
-	// Create an event handler that executes when the page load event is
-	// received.
-	loadEventHandler := socket.NewEventHandler(
-		"Page.loadEventFired",
-
+	// Create an event handler that will execute when the page load event
+	// fires with a closure that will capture the screenshot and write
+	// the result to the results channel. This can also be done manually
+	// via:
+	//	eventHandler := socket.NewEventHandler(
+	//		"Page.loadEventFired",
+	//		func(response *socket.Response) {
+	//			...
+	//			results <- screenshotResult
+	//		},
+	//	)
+	//	tab.AddEventHandler(eventHandler)
+	tab.Page().OnLoadEventFired(
 		// This function will generate a screenshot and write the data
 		// to the results channel.
-		func(response *socket.Response) {
+		func(event *page.LoadEventFiredEvent) {
 
 			// Set the device emulation parameters.
 			overrideResult := <-tab.Emulation().SetDeviceMetricsOverride(
@@ -118,10 +125,6 @@ func main() {
 			results <- screenshotResult
 		},
 	)
-
-	// Add the handler to the stack for this tab. Multiple handlers can
-	// listen to the same event.
-	tab.AddEventHandler(loadEventHandler)
 
 	// Wait for the handler to fire
 	result := <-results
