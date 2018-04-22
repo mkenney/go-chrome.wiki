@@ -16,7 +16,7 @@ The screenshot will be written to a file named `example.jpg` in that location.
 
 # Screenshot script
 
-For the screenshot to work as expected, we have to wait for the page to load. Requesting a screenshot will generate an image of whatever Chrome has rendered at the time of the request, usually a blank pr partially rendered screen if the page hasn't been given time to load.
+For the screenshot to work as expected, we have to wait for the page to load. Requesting a screenshot will generate an image of whatever Chrome has rendered at the time of the request, usually a blank or partially rendered screen if the page hasn't been given time to load.
 
 This script uses an event listener to wait until the [`Page.loadEventFired`](https://chromedevtools.github.io/devtools-protocol/tot/Page/#event-loadEventFired) event fires before rendering the screenshot.
 
