@@ -4,17 +4,17 @@ Following the examples of [starting Chrome](https://github.com/mkenney/go-chrome
 
 ```go
 resultChan := tab.Accessibility.GetPartialAXTree(&accessibility.GetPartialAXTreeParams{
-	NodeID: dom.NodeID(1),
+	NodeID:         dom.NodeID(1),
 	FetchRelatives: false,
 })
 axTree := <-resultChan
 ```
 
-Notice that the call returns a channel that will return the results. This is true of all calls in this API. This is due to the asyncronous nature of writing messages to a socket and polling for the response. Because this is consistent across all protocol calls, a more idomatic way of writing the code for calls that need to block until a response is received is
+Notice that the call returns a channel that will return the results when they become available. This is due to the asyncronous nature of writing messages to a socket and polling for the response and is true of all calls in this API. Because this is consistent across all protocol calls, a more idomatic way of writing code for calls that need to block until a response is available is to receive directly from the channel rather than writing it to a variable:
 
 ```go
 axTree := <-tab.Accessibility.GetPartialAXTree(&accessibility.GetPartialAXTreeParams{
-	NodeID: dom.NodeID(1),
+	NodeID:         dom.NodeID(1),
 	FetchRelatives: false,
 })
 ```
