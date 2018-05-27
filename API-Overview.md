@@ -19,6 +19,6 @@ axTree := <-tab.Accessibility.GetPartialAXTree(&accessibility.GetPartialAXTreePa
 })
 ```
 
-Some portions of the DevTools Protocol that conflict with idiomatic Go practices do break the naming paridigm a bit. For example, the protocol data type [`Animation.AnimationEffect`](https://chromedevtools.github.io/devtools-protocol/tot/Animation#type-AnimationEffect) has been renamed to [`animation.Effect`](https://github.com/mkenney/go-chrome/blob/master/tot/cdtp/animation/cdtp.go#L59) to avoid [stuttering](https://blog.golang.org/package-names#TOC_3.). This change has also been consistently made across all data types that would cause stutter.
+There are some portions of the DevTools Protocol that conflict with idiomatic Go practices, in those cases the naming paridigm has been broken a bit. For example, the protocol data type [`Animation.AnimationEffect`](https://chromedevtools.github.io/devtools-protocol/tot/Animation#type-AnimationEffect) has been renamed to [`animation.Effect`](https://github.com/mkenney/go-chrome/blob/master/tot/cdtp/animation/cdtp.go#L59) to avoid [stuttering](https://blog.golang.org/package-names#TOC_3.). This change has also been consistently made across all data types that would cause stutter.
 
 
