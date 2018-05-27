@@ -23,3 +23,5 @@ There are some portions of the DevTools Protocol that conflict with idiomatic Go
 
 All protocol calls that take parameters accept a struct matching the method call with the string `Params` appended and ALL calls return a struct named similarly but with the string `Result` appended. As in the example above, the method [`Accessibility.GetPartialAXTree`](https://github.com/mkenney/go-chrome/blob/master/tot/socket/cdtp.accessibility.go#L26) accepts a pointer to an [`accessibility.GetPartialAXTreeParams`](https://github.com/mkenney/go-chrome/blob/master/tot/cdtp/accessibility/command.go#L12) struct and returns a pointer to an [`accessibility.GetPartialAXTreeResult`](https://github.com/mkenney/go-chrome/blob/master/tot/cdtp/accessibility/command.go#L26) struct.
 
+Calls that don't have a documented return value like [`Animation.disable`](https://chromedevtools.github.io/devtools-protocol/tot/Animation#method-disable) will still return a [struct with an `Err` property](https://github.com/mkenney/go-chrome/blob/master/tot/cdtp/animation/command.go#L12) containing any errors that occurred while communicating with the chrome websocket or processing the data.
+
