@@ -7,5 +7,8 @@
 * [[Capture a screenshot|Example:-chrome.socket.Page.CaptureScreenshot]]
 * [[Complete screenshot program|Example:-Capture-A-Screenshot]]
 
+#### Other examples
+* [Access DOM nodes](https://github.com/mkenney/go-chrome/issues/90)
+
 # Dev tools
 * [Headless Chromium image](https://hub.docker.com/r/mkenney/chromium-headless/)
