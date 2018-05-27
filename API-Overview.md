@@ -1,0 +1,1 @@
+The API is laid out match the [Chrme DevTools Protocol Viewer](https://chromedevtools.github.io/devtools-protocol/tot/) documentation.
