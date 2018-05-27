@@ -8,7 +8,8 @@
 * [[Complete screenshot program|Example:-Capture-A-Screenshot]]
 
 #### Other examples
-* [Access DOM nodes](https://github.com/mkenney/go-chrome/issues/90)
+* [Access DOM nodes](https://github.com/mkenney/go-chrome/blob/master/test/dom/main.go#L64)
+* [Render HTML string as PNG](https://github.com/mkenney/go-chrome/blob/master/test/screenshot-html/main.go#L84-L118)
 
 # Dev tools
 * [Headless Chromium image](https://hub.docker.com/r/mkenney/chromium-headless/)
