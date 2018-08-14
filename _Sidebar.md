@@ -11,6 +11,7 @@
 * [[Complete screenshot program|Example:-Capture-A-Screenshot]]
 
 #### Other examples
+* [Interact with Chrome remotely](https://github.com/mkenney/go-chrome/issues/109)
 * [Access DOM nodes](https://github.com/mkenney/go-chrome/blob/master/test/dom/main.go#L64)
 * [Render HTML string as PNG](https://github.com/mkenney/go-chrome/blob/master/test/screenshot-html/main.go#L76-L118)
 
