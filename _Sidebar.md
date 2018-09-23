@@ -1,7 +1,7 @@
-## API Documentation
+## Documentation
 * [[Overview|API-Overview]]
 
-## API Examples
+## Examples
 #### Capturing a screenshot
 * [[Launch Headless Chrome|Example:-chrome.New]]
 * [[Open a new tab|Example:-chrome.Browser.NewTab]]
