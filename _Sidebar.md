@@ -16,5 +16,14 @@
 * [Render HTML string as PNG](https://github.com/mkenney/go-chrome/blob/master/test/screenshot-html/main.go#L76-L118)
 * [Detect socket failure](https://github.com/mkenney/go-chrome/tree/master/_examples/detect-socket-failure)
 
-# Dev tools
+## Dev tools
 * [Headless Chromium image](https://hub.docker.com/r/mkenney/chromium-headless/)
+
+## [Releases](https://github.com/mkenney/go-chrome/releases)
+#### v1.0.0 release candidates
+* [`v1.0.0-rc6`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc6)
+* [`v1.0.0-rc5`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc5)
+* [`v1.0.0-rc4`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc4)
+* [`v1.0.0-rc3`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc3)
+* [`v1.0.0-rc2`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc2)
+* [`v1.0.0-rc1`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc1)
