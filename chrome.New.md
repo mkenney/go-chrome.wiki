@@ -1,4 +1,7 @@
-See https://developers.google.com/web/updates/2017/04/headless-chrome#cli for details about startup flags.
+# Local Chromium
+
+Initialize and start a chrom process in headless mode to interact with. See https://developers.google.com/web/updates/2017/04/headless-chrome#cli for details about startup flags:
+
 
 ```go
 package main
