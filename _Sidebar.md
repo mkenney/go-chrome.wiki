@@ -1,5 +1,5 @@
 ## Documentation
-* [[Overview|API-Overview]]
+* [[Overview|Overview]]
 
 ## Examples
 #### Capturing a screenshot
