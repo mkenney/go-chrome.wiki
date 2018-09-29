@@ -3,12 +3,12 @@
 
 ## Examples
 #### Capturing a screenshot
-* [[Initialize a Chrome handler|Example:-chrome.New]]
-* [[Open a new tab|Example:-chrome.Browser.NewTab]]
-* [[Enable Page events|Example:-chrome.Browser.Socket.Page.Enable]]
-* [[Define an event handler|Example:-chrome.socket.AddEventHandler]]
-* [[Capture a screenshot|Example:-chrome.socket.Page.CaptureScreenshot]]
-* [[Complete screenshot program|Example:-Capture-A-Screenshot]]
+* [[Initialize a Chrome handler|chrome.New]]
+* [[Open a new tab|chrome.Browser.NewTab]]
+* [[Enable Page events|chrome.Browser.Socket.Page.Enable]]
+* [[Define an event handler|chrome.socket.AddEventHandler]]
+* [[Capture a screenshot|chrome.socket.Page.CaptureScreenshot]]
+* [[Complete screenshot program|Capture-A-Screenshot]]
 
 #### Other examples
 * [Interact with Chrome across network](https://github.com/mkenney/go-chrome/issues/109#issuecomment-410908397)
