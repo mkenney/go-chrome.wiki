@@ -3,7 +3,7 @@
 
 ## Examples
 #### Capturing a screenshot
-* [[Initialize a Chrome manager|Example:-chrome.New]]
+* [[Initialize a Chrome handler|Example:-chrome.New]]
 * [[Open a new tab|Example:-chrome.Browser.NewTab]]
 * [[Enable Page events|Example:-chrome.Browser.Socket.Page.Enable]]
 * [[Define an event handler|Example:-chrome.socket.AddEventHandler]]
