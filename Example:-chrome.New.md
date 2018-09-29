@@ -57,8 +57,8 @@ func main() {
 
 	// Define a chrome instance with remote debugging enabled.
 	browser := chrome.New(
-		// See https://developers.google.com/web/updates/2017/04/headless-chrome#cli
-		// for details about startup flags
+		// Initialize a Chrome instance with information about how to contact
+		// the remote Chromium process.
 		&chrome.Flags{
 			"addr":               "0.0.0.0",
 			"port":               9222,
