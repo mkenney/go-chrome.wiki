@@ -11,7 +11,7 @@
 * [[Complete screenshot program|Capture-A-Screenshot]]
 
 #### Other examples
-* [Interact with Chrome across network](https://github.com/mkenney/go-chrome/issues/109#issuecomment-410908397)
+* [Interact with Chrome across network](https://github.com/mkenney/go-chrome/wiki/chrome.New#remote-chromium)
 * [Access DOM nodes](https://github.com/mkenney/go-chrome/blob/master/test/dom/main.go#L64)
 * [Render HTML string as PNG](https://github.com/mkenney/go-chrome/blob/master/test/screenshot-html/main.go#L76-L118)
 * [Detect socket failure](https://github.com/mkenney/go-chrome/tree/master/_examples/detect-socket-failure)
