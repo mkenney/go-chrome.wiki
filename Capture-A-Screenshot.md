@@ -128,6 +128,9 @@ func main() {
 
 	// Wait for the handler to fire
 	result := <-results
+	if nil != result.Err {
+		panic(result.Err)
+	}
 
 	// Decode the base64 encoded image data
 	data, err := base64.StdEncoding.DecodeString(result.Data)
