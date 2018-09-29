@@ -44,6 +44,8 @@ func main() {
 }
 ```
 
+# Remote Chromium
+
 It is also possible to initialize a `Chrome` struct for a remote Chromium instance by omitting the `Launch` call. Most of the other flags can be omitted in this case:
 
 ```go
