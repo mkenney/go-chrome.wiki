@@ -12,8 +12,8 @@
 
 #### Other examples
 * [Interact with Chrome across network](https://github.com/mkenney/go-chrome/wiki/chrome.New#remote-chromium)
-* [Access DOM nodes](https://github.com/mkenney/go-chrome/blob/master/test/dom/main.go#L64)
-* [Render HTML string as PNG](https://github.com/mkenney/go-chrome/blob/master/test/screenshot-html/main.go#L76-L118)
+* [Access DOM nodes](https://github.com/mkenney/go-chrome/tree/master/_examples/get-dom-node)
+* [Render HTML string as PNG](https://github.com/mkenney/go-chrome/tree/master/_examples/screenshot-html-string)
 * [Detect socket failure](https://github.com/mkenney/go-chrome/tree/master/_examples/detect-socket-failure)
 
 ## Dev tools
