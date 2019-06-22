@@ -21,6 +21,8 @@
 
 ## [Releases](https://github.com/mkenney/go-chrome/releases)
 #### v1.0.0 release candidates
+* [`v1.0.0-rc8`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc8)
+* [`v1.0.0-rc7`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc7)
 * [`v1.0.0-rc6`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc6)
 * [`v1.0.0-rc5`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc5)
 * [`v1.0.0-rc4`](https://github.com/mkenney/go-chrome/releases/tag/v1.0.0-rc4)
